@@ -8,6 +8,9 @@ redirect_from:
 ---
 
 {% include base_path %}
+
+* Research Assistant@Vanderbilt VeriVITAL
+  * Project: Causal Fairness Verification
  
 * Research Assistant@School of Mathematics, Shandong University
   * Project: The Application of Game Theory: Migration Costs, Switching Probabilities, and Quality Differentiation in Oligopolistic Competition
