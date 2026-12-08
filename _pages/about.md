@@ -15,7 +15,7 @@ These are the questions I am trying to answer through my research:
 
 * **Interpretability and model improvement**: How can formal verification guide model improvement and selection, and what trade-offs arise between interpretability, predictive performance, and computational efficiency?
 
-* **Decision-making under uncertainty**: How can these guarantees, along with their limitations, inform decisions in public-service systems where resources are scarce and uncertainty cannot always be resolved?
+* **Decision-making under uncertainty and constraints**: How can these guarantees, along with their limitations, inform decisions in public-service systems where resources are scarce and uncertainty cannot always be resolved?
 
 
 
