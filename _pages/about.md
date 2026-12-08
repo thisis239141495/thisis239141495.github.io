@@ -7,12 +7,15 @@ redirect_from:
   - /about/
   - /about.html
 ---
-As a senior at Vanderbilt University, pursuing double majors in Mathematics and Computer Science, I am interested in **building scalable and interpretable learning algorithms for social-scale systems** in both theory and application sides.
+I am a senior at Vanderbilt University, double majoring in Computer Science and Mathematics. My research interests lie at the intersection of algorithmic fairness, causal inference, interpretable machine learning, and optimization under uncertainty. I am particularly interested in how we can verify, select, and improve learning models for consequential decisions, especially when causal assumptions are uncertain and computational or institutional resources are limited. 
 
 These are the questions I am trying to answer through my research: 
-* How can learning algorithms be used to assist or enhance decision-making in human-managed systems under high-stress conditions?
-* How can algorithm optimized models be restructured to better fit the specific demands of resource-constrained social-scale systems?
-* How can we ensure the scalability of learning-based solutions, such that they remain robust and efficient when deployed across diverse, large-scale environments?
+
+* **Fairness and causal uncertainty**: What fairness guarantees can we establish about a model when the causal assumptions underlying its predictions and counterfactuals are uncertain?
+
+* **Interpretability and model improvement**: How can formal verification guide model improvement and selection, and what trade-offs arise between interpretability, predictive performance, and computational efficiency?
+
+* **Decision-making under uncertainty**: How can these guarantees, along with their limitations, inform decisions in public-service systems where resources are scarce and uncertainty cannot always be resolved?
 
 
 
