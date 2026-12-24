@@ -85,7 +85,7 @@ related: false
 </nav>
 
 <article id="fairness">
-  <p class="yw-kicker">01 &nbsp; / &nbsp; Formal Verification &amp Neural Network Retraining</p>
+  <p class="yw-kicker">01 &nbsp; / &nbsp; Formal Verification & Neural Network Retraining</p>
   <h2>Causally Constrained Robustness Verification of Neural Network Fairness</h2>
   <p class="yw-meta">VeriVITA Lab, Vanderbilt University · Supervisor: Prof. Taylor T. Johnson </p>
   <p>Would a model make the same decision for the same person if a protected attribute were different? Holding every other feature fixed can miss changes that would follow from that intervention. I study how the answer depends on the causal relationships we assume and how precisely we can estimate them.</p>
