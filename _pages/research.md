@@ -168,7 +168,7 @@ related: false
       </div>
       <details>
         <summary>How the example works</summary>
-        <p>Try radii 0.5, 1.6 and 2.6 with the original model. Then switch to the repaired model at the same radius. The reference input (2, 3) is in class 0. Counterfactuals lie on the segment (5.3 + t, 3 − 0.55t) for |t| ≤ r. The box allows the two coordinates to vary independently. This conservative verifier uses only the box to issue a certificate, even when the segment would allow a tighter check. This conservative verifier uses only the box to issue a certificate, even when the segment would allow a tighter check.</p>
+        <p>Try radii 0.5, 1.6 and 2.6 with the original model. Then switch to the repaired model at the same radius. The reference input (2, 3) is in class 0. Counterfactuals lie on the segment (5.3 + t, 3 − 0.55t) for |t| ≤ r. The box allows the two coordinates to vary independently. This conservative verifier uses only the box to issue a certificate, even when the segment would allow a tighter check.</p>
         <p>The classifier predicts class 1 when wx + 0.6y ≥ 8.5. Initially w = 1. The repair reduces w only as far as needed to cap the maximum score on the current box at 8.4. It recomputes the weight as the radius changes. This two-feature example illustrates a constraint on one weight. The research experiments use neural networks.</p>
       </details>
     </figure>
