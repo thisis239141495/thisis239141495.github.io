@@ -75,6 +75,27 @@ related: false
   #yw-research nav {gap:.4em .85em}
   #yw-research button {min-height:40px}
 }
+
+#yw-research .loc-street {position:relative;height:8.1em;margin:.35em 1.1em .55em}
+#yw-research .loc-axis,#yw-research .loc-span {position:absolute;left:0;right:0;top:3.2em;height:5px;background:#c9d6df;border-radius:5px}
+#yw-research .loc-span {left:25%;right:25%;background:#789aa9}
+#yw-research .loc-marker,#yw-research .loc-trial {position:absolute;display:grid;place-items:center;font-weight:700;transform:translateX(-50%);width:2em;height:2em;top:.25em;color:#fff;border-radius:6px}
+#yw-research .loc-marker:after,#yw-research .loc-trial:after {content:"";position:absolute;height:1.2em;width:3px;background:inherit;top:95%}
+#yw-research .loc-a {background:var(--teal);left:25%}
+#yw-research .loc-b {background:var(--blue);left:75%}
+#yw-research .loc-trial {background:#a35e14;top:4.55em}
+#yw-research .loc-trial:after {top:auto;bottom:95%}
+#yw-research .loc-close .loc-a {transform:translateX(-103%)}
+#yw-research .loc-close .loc-b {transform:translateX(3%)}
+#yw-research .loc-close .loc-a:after {right:-3%}
+#yw-research .loc-close .loc-b:after {left:-3%}
+#yw-research .loc-scale {position:absolute;bottom:0;left:-1em;right:-1em;display:flex;justify-content:space-between;color:var(--muted);font-size:.78em}
+#yw-research .loc-metrics {display:flex;flex-wrap:wrap;gap:.5em 1em;margin:.5em 0 .85em;font-variant-numeric:tabular-nums}
+#yw-research .loc-metrics div {flex:1 1 auto}
+#yw-research .loc-metrics span {display:block;font-size:.8em;color:var(--muted)}
+#yw-research .loc-metrics strong {font-size:1.1em}
+#yw-research .loc-test {margin-top:1em;padding-top:.8em;border-top:1px solid var(--line)}
+#yw-research .loc-test p {margin:.3em 0 .8em}
 </style>
 
 <div id="yw-research" markdown="0">
@@ -200,19 +221,66 @@ related: false
 </article>
 
 <article id="game-theory">
-  <p class="yw-kicker">03 &nbsp; / &nbsp; Game Theory</p>
-  <h2>Location and quality in competitive markets</h2>
-  <p class="yw-meta">School of Mathematics, Shandong University; Supervisor: Dr. Jin Xu </p>
-  <p>How should a firm choose its location and product quality when a rival can respond? I derived equilibrium strategies under quantity competition (Cournot) and price competition (Bertrand). In a two-stage Hotelling game, I used Mathematica to solve for subgame-perfect equilibria.</p>
-  <figure id="yw-market" hidden aria-labelledby="yw-market-title">
-    <figcaption id="yw-market-title"><small>Interactive illustration · Hotelling model</small>Where would a buyer switch firms?</figcaption>
-    <label for="yw-advantage">Quality advantage of A <output id="yw-delta" for="yw-advantage">+0.20</output></label>
-    <input type="range" min="-1" max="1" step="0.05" value="0.2" id="yw-advantage"/>
-    <div class="yw-label" aria-live="polite"><strong id="yw-a"></strong><strong id="yw-b"></strong></div>
-    <div class="yw-bar" aria-hidden="true" style="margin-bottom:.8em"><span id="yw-a-bar" class="yw-green"></span><span id="yw-b-bar" class="yw-blue"></span></div>
-    <p class="yw-small">The firms sit at opposite ends of a unit interval. Buyers are uniformly distributed, prices are equal, and each unit of travel costs one. A buyer at the color boundary is indifferent. This illustration holds the firms’ decisions fixed to isolate consumer choice.</p>
-    <details><summary>Deriving the market shares</summary><p>A buyer at x receives utility q<sub>A</sub> − x from A and q<sub>B</sub> − (1 − x) from B, up to the common price. Equating the two gives x = (1 + q<sub>A</sub> − q<sub>B</sub>) / 2. With full market coverage, A serves the share x and B serves the remaining 1 − x.</p></details>
-  </figure>
+  <p class="yw-kicker">03 &nbsp; / &nbsp; Game theory</p>
+  <h2>Why do competing stores open next door?</h2>
+  <p class="yw-meta">School of Mathematics, Shandong University · Advised by Dr. Jin Xu · Summer 2025</p>
+  <p>Two pharmacies can share a street corner while residents at either end of the street have a long walk. Why would either pharmacy choose a location so close to its rival? This question drew me to spatial competition.</p>
+  <p>During my summer research, I studied how firms choose locations and product quality when they anticipate a rival’s response. I compared quantity competition (Cournot) with price competition (Bertrand) and used Mathematica to solve a two-stage Hotelling game for subgame-perfect equilibria.</p>
+  <section id="location-extension">
+    <h3>What changes when stores can set prices?</h3>
+    <p class="yw-meta">Independent follow-up · Interactive model · 2026</p>
+    <p>To revisit the location question, I consider a street with two kinds of purchases. Some goods sell at the same fixed price in both stores. For the rest, each store chooses its own price after observing both locations. Moving closer to a rival attracts nearby buyers at the common price, but it also makes undercutting more attractive on the other purchases.</p>
+    <figure id="yw-market" aria-labelledby="yw-market-title">
+      <figcaption id="yw-market-title"><small>Two-stage Hotelling model · One-kilometer street</small>Where would the stores settle?</figcaption>
+      <div class="loc-tools" hidden>
+        <label for="yw-share">Purchases at the fixed price <output id="yw-share-n" for="yw-share">40%</output></label>
+        <input id="yw-share" type="range" min="0" max="100" step="1" value="40"/>
+        <div class="yw-choices" role="group" aria-label="Pricing examples">
+          <button type="button" data-s="0">All flexible</button>
+          <button type="button" data-s="40">40% fixed</button>
+          <button type="button" data-s="50">50% fixed</button>
+          <button type="button" data-s="100">All fixed</button>
+        </div>
+      </div>
+      <div class="loc-street" role="img" id="yw-street" aria-label="Store A at 250 meters and store B at 750 meters">
+        <div class="loc-axis"></div>
+        <div class="loc-span" id="yw-span"></div>
+        <span class="loc-marker loc-a" id="yw-pin-a">A</span>
+        <span class="loc-marker loc-b" id="yw-pin-b">B</span>
+        <span class="loc-trial" id="yw-pin-t" hidden>A′</span>
+        <div class="loc-scale"><span>0 m</span><span>250</span><span>500</span><span>750</span><span>1,000 m</span></div>
+      </div>
+      <div class="loc-metrics" aria-live="polite">
+        <div><span>Store locations</span><strong id="yw-sites">250 / 750 m</strong></div>
+        <div><span>Separation</span><strong id="yw-gap">500 m</strong></div>
+        <div><span>Mean walk</span><strong id="yw-walk">125 m</strong></div>
+      </div>
+      <p class="yw-small" id="yw-insight">At 40% fixed pricing, the stores sit at the quarter points. These locations minimize the average distance to the nearest store.</p>
+      <div class="loc-tools loc-test" hidden>
+        <strong>Could A earn more by moving?</strong>
+        <p class="yw-small">Keep B in place. Move A using the slider below. Both stores reprice flexible purchases. The gold marker shows A’s trial location.</p>
+        <label for="yw-move">A’s alternative location <output id="yw-move-n" for="yw-move">400 m</output></label>
+        <input id="yw-move" type="range" min="0" max="1000" step="any" value="400"/>
+        <div class="yw-choices">
+          <button type="button" id="yw-stay">Stay at equilibrium</button>
+          <button type="button" id="yw-join">Match B’s location</button>
+        </div>
+        <div class="yw-bars" aria-live="polite">
+          <div><div class="yw-label">A’s equilibrium profit <strong id="yw-base"></strong></div><div class="yw-bar" aria-hidden="true"><span id="yw-base-bar" class="yw-green"></span></div></div>
+          <div><div class="yw-label">A’s profit after moving <strong id="yw-alt"></strong></div><div class="yw-bar" aria-hidden="true"><span id="yw-alt-bar" style="background:#ac671d"></span></div></div>
+        </div>
+        <p id="yw-change" class="yw-small" aria-live="polite"></p>
+      </div>
+      <details>
+        <summary>Assumptions and solution</summary>
+        <p>Normalize the street to [0, 1]. Buyers are uniform in both segments, everyone buys one unit, and ties split evenly. The fixed price is 1, marginal cost is zero and travel costs equal squared distance. Locations are chosen simultaneously, followed by simultaneous pricing for the flexible segment.</p>
+        <p>For distinct locations a &lt; b, let d = b − a. A buyer at x minimizes price plus travel cost. The fixed-price cutoff is (a + b)/2. With flexible prices, the cutoff shifts by (p<sub>B</sub> − p<sub>A</sub>)/(2d). Solving the two price best responses gives p<sub>A</sub> = d(2 + a + b)/3 and p<sub>B</sub> = d(4 − a − b)/3. At the same location, both flexible prices are zero.</p>
+        <p>Writing s for the fixed-price fraction, the left store earns s(a + b)/2 + (1 − s)d(2 + a + b)²/18. Maximizing over locations gives a symmetric equilibrium with d = (3/2)(1 − 2s)/(1 − s), clipped to [0, 1] for s &lt; 1. If s = 1, both stores choose the midpoint. The locations are (1 − d)/2 and (1 + d)/2.</p>
+        <p>The mean walk is 1,000 × [d² + (1 − d)²]/4 meters at the symmetric equilibrium. This measures physical access. The pricing subgame follows the <a href="https://felixmunozgarcia.com/wp-content/uploads/2019/09/hotelling_with_quadratic_costs-2.pdf">quadratic Hotelling model</a>. The split between fixed and flexible purchases is the extension explored here.</p>
+      </details>
+    </figure>
+    <p class="yw-note"><strong>Same walk, opposite locations.</strong> With only flexible pricing the stores choose opposite ends. With only fixed pricing both choose the center. In either case the average customer walks 250 meters. At a 40% fixed-price share that falls to 125 meters. These thresholds depend on the model’s price and travel-cost assumptions.</p>
+  </section>
 </article>
 <a class="yw-back" href="#yw-research">Back to projects ↑</a>
 </div>
@@ -307,19 +375,73 @@ related: false
   compare('all');
   el('comparison').hidden = false;
 
-  function market() {
-    const advantage = Number(el('advantage').value);
-    const share = (1 + advantage) * 50;
-    const a = Number(share.toFixed(1)) + '%';
-    const b = Number((100 - share).toFixed(1)) + '%';
-    el('delta').textContent = (advantage > 0 ? '+' : '') + advantage.toFixed(2);
-    el('a').textContent = 'Firm A · ' + a;
-    el('b').textContent = 'Firm B · ' + b;
-    el('a-bar').style.width = a;
-    el('b-bar').style.width = b;
+  /* Normalize locations and recompute the pricing subgame after every move. */
+  const loc = el('market');
+  const pct = x => Number((100*x).toFixed(3)) + '%';
+  const meters = x => Number((x*1000).toFixed(1)).toLocaleString('en-US') + ' m';
+  function profitA(x, b, s) {
+    if (Math.abs(x-b) < 1e-12) return s/2;
+    const left = x < b;
+    const mid = (x+b)/2;
+    const u = left ? 1+mid : 2-mid;
+    return s*(left ? mid : 1-mid) + (1-s)*Math.abs(x-b)*2*u*u/9;
   }
-  el('advantage').addEventListener('input', market);
+  function sites(s) {
+    const d = s >= 0.5 ? 0 : Math.min(1, 1.5*(1-2*s)/(1-s));
+    return [(1-d)/2,(1+d)/2];
+  }
+  function market() {
+    const s = Number(el('share').value)/100;
+    const [a,b] = sites(s);
+    const d = b-a;
+    const x = Number(el('move').value)/1000;
+    const base = profitA(a,b,s), alt = profitA(x,b,s);
+    const loss = Math.max(0,base-alt);
+    el('share-n').textContent = Math.round(s*100)+'%';
+    el('move-n').textContent = meters(x);
+    el('pin-a').style.left = pct(a);
+    el('pin-b').style.left = pct(b);
+    el('pin-t').style.left = pct(x);
+    el('pin-t').hidden = false;
+    el('span').style.left = pct(a);
+    el('span').style.right = pct(1-b);
+    el('street').classList.toggle('loc-close',d<0.145);
+    el('street').setAttribute('aria-label','A at '+meters(a)+', B at '+meters(b)+', trial A at '+meters(x));
+    el('sites').textContent = meters(a).slice(0,-2)+' / '+meters(b);
+    el('gap').textContent = meters(d);
+    el('walk').textContent = meters((d*d+(1-d)*(1-d))/4);
+    el('insight').textContent = d === 1 ? 'Separation softens price competition. Both stores prefer the ends of the street.' :
+      d === 0 ? 'At least half the purchases have a common price. Moving away from the center now gives up too many of those buyers.' :
+      s === 0.4 ? 'At 40% fixed pricing, the stores sit at the quarter points. These locations minimize the average distance to the nearest store.' :
+      'Both incentives matter. More fixed-price purchases draw each store closer to the center.';
+    el('base').textContent = base.toFixed(4);
+    el('alt').textContent = alt.toFixed(4);
+    el('base-bar').style.width = pct(base/0.5);
+    el('alt-bar').style.width = pct(alt/0.5);
+    const mid = (x+b)/2;
+    const fixed = Math.abs(x-b)<1e-12 ? 0.5 : (x<b ? mid : 1-mid);
+    const flex = (1+fixed)/3;
+    const percent = v => (100*v).toFixed(1)+'%';
+    const price = 2*Math.abs(x-b)*flex;
+    const parts = [];
+    if (s>0) parts.push('A’s share of fixed-price sales goes from 50% to '+percent(fixed)+'.');
+    if (s<1) parts.push('A’s share of flexible-price sales goes from 50% to '+percent(flex)+'. A’s flexible price goes from '+d.toFixed(4)+' to '+price.toFixed(4)+'.');
+    parts.push(loss < 1e-10 ? 'Profit is unchanged.' : (loss < .00005 ? 'Profit falls by less than 0.0001.' : 'Profit falls by '+loss.toFixed(4)+'.'));
+    el('change').textContent = parts.join(' ');
+    loc.querySelectorAll('button[data-s]').forEach(btn=>btn.setAttribute('aria-pressed',String(Number(btn.dataset.s)===Math.round(s*100))));
+  }
+  function changeShare() {
+    const s = Number(el('share').value)/100;
+    const a = sites(s)[0];
+    el('move').value = String(Math.round(1000*(a<.35 ? a+.15 : a-.15)));
+    market();
+  }
+  el('share').addEventListener('input', changeShare);
+  el('move').addEventListener('input', market);
+  el('stay').addEventListener('click', function(){el('move').value=String(1000*sites(Number(el('share').value)/100)[0]);market();});
+  el('join').addEventListener('click', function(){el('move').value=String(1000*sites(Number(el('share').value)/100)[1]);market();});
+  loc.querySelectorAll('button[data-s]').forEach(btn=>btn.addEventListener('click',function(){el('share').value=btn.dataset.s; changeShare();}));
   market();
-  el('market').hidden = false;
+  loc.querySelectorAll('.loc-tools').forEach(part=>{part.hidden=false;});
 }());
 </script>
