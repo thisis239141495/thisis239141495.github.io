@@ -79,15 +79,15 @@ related: false
 
 <div id="yw-research" markdown="0">
 <nav aria-label="Research projects">
-  <a href="#fairness"><b>01</b> Fairness &amp; repair</a>
+  <a href="#fairness"><b>01</b> Fairness &amp; Retraining</a>
   <a href="#interpretability"><b>02</b> Interpretable ML</a>
   <a href="#game-theory"><b>03</b> Game theory</a>
 </nav>
 
 <article id="fairness">
-  <p class="yw-kicker">01 &nbsp; / &nbsp; Formal verification</p>
-  <h2>Counterfactual fairness and model repair</h2>
-  <p class="yw-meta">VeriVITAL Lab, Vanderbilt University · Advised by Prof. Taylor T. Johnson · 2026–present</p>
+  <p class="yw-kicker">01 &nbsp; / &nbsp; Formal Verification &amp Neural Network Retraining</p>
+  <h2>Causally Constrained Robustness Verification of Neural Network Fairness</h2>
+  <p class="yw-meta">VeriVITA Lab, Vanderbilt University · Supervisor: Prof. Taylor T. Johnson </p>
   <p>Would a model make the same decision for the same person if a protected attribute were different? Holding every other feature fixed can miss changes that would follow from that intervention. I study how the answer depends on the causal relationships we assume and how precisely we can estimate them.</p>
 
   <section id="verification">
@@ -169,9 +169,9 @@ related: false
 </article>
 
 <article id="interpretability">
-  <p class="yw-kicker">02 &nbsp; / &nbsp; Interpretable machine learning</p>
+  <p class="yw-kicker">02 &nbsp; / &nbsp; Interpretable Machine Learning</p>
   <h2>When does an interpretable model fall short?</h2>
-  <p class="yw-meta">Joint work with Kaleab Asfaw Azezew · CS 6362, Advanced Machine Learning · Vanderbilt University · 2026</p>
+  <p class="yw-meta">Coauthor: Kaleab Azezew · Course Project for CS 6362 (Advanced Machine Learning)</p>
   <p>A simple model can outperform a more flexible one on a small, noisy sample. Would that advantage survive if we collected more data? We designed synthetic tasks to separate the error caused by interactions a model cannot express from the error caused by limited training data.</p>
   <p>A generalized additive model (GAM) gives each feature its own effect. An explainable boosting machine (EBM) can also capture pairwise interactions. We compared both with LightGBM across 21 types of data-generating processes, four noise levels and seven sample sizes.</p>
   <figure id="yw-comparison" hidden aria-labelledby="yw-comparison-title">
@@ -200,9 +200,9 @@ related: false
 </article>
 
 <article id="game-theory">
-  <p class="yw-kicker">03 &nbsp; / &nbsp; Game theory</p>
+  <p class="yw-kicker">03 &nbsp; / &nbsp; Game Theory</p>
   <h2>Location and quality in competitive markets</h2>
-  <p class="yw-meta">School of Mathematics, Shandong University · Advised by Dr. Jin Xu · Summer 2025</p>
+  <p class="yw-meta">School of Mathematics, Shandong University · Supervisor: Dr. Jin Xu </p>
   <p>How should a firm choose its location and product quality when a rival can respond? I derived equilibrium strategies under quantity competition (Cournot) and price competition (Bertrand). In a two-stage Hotelling game, I used Mathematica to solve for subgame-perfect equilibria.</p>
   <figure id="yw-market" hidden aria-labelledby="yw-market-title">
     <figcaption id="yw-market-title"><small>Interactive illustration · Hotelling model</small>Where would a buyer switch firms?</figcaption>
