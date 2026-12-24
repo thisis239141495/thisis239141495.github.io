@@ -223,7 +223,7 @@ related: false
 <article id="game-theory">
   <p class="yw-kicker">03 &nbsp; / &nbsp; Game theory</p>
   <h2>Why do competing stores open next door?</h2>
-  <p class="yw-meta">School of Mathematics, Shandong University · Advised by Dr. Jin Xu · Summer 2025</p>
+  <p class="yw-meta">School of Mathematics, Shandong University, Supervisor: Dr. Jin Xu </p>
   <p>Two pharmacies can share a street corner while residents at either end of the street have a long walk. Why would either pharmacy choose a location so close to its rival? This question drew me to spatial competition.</p>
   <p>During my summer research, I studied how firms choose locations and product quality when they anticipate a rival’s response. I compared quantity competition (Cournot) with price competition (Bertrand) and used Mathematica to solve a two-stage Hotelling game for subgame-perfect equilibria.</p>
   <section id="location-extension">
