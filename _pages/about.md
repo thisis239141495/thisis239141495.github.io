@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a senior at Vanderbilt University, double majoring in Computer Science and Mathematics. My research interests lie at the intersection of algorithmic fairness, causal inference, interpretable machine learning, and optimization under uncertainty. I am particularly interested in how we can develop, select, and improve learning models for consequential decisions, especially when causal assumptions are uncertain and computational or institutional resources are limited. 
+I am a senior at Vanderbilt University, double majoring in Computer Science and Mathematics. My research interests lie at the intersection of algorithmic fairness, causal inference, interpretable machine learning, and decision-making under uncertainty. I am particularly interested in how we can develop, select, and improve learning models for consequential decisions, especially when causal assumptions are uncertain and computational or institutional resources are limited. 
 
 These are the questions I am trying to answer through my research: 
 
