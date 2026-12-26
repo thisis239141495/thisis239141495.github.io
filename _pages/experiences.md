@@ -32,7 +32,6 @@ Professional
 * Logistics Intern@Vanderbilt Athletics
 * Machine Learning Engineer Intern@Inspur
 * Equity Research Intern@Zhongtai Securities
-* Student Co-Coordinator@IEEE International Conference on Universal Village 2022
 
 
 Community
