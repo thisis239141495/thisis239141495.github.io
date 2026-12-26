@@ -7,15 +7,15 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a senior at Vanderbilt University, double majoring in Computer Science and Mathematics. My research interests lie at the intersection of algorithmic fairness, causal inference, interpretable machine learning, and optimization under uncertainty. I am particularly interested in how we can verify, select, and improve learning models for consequential decisions, especially when causal assumptions are uncertain and computational or institutional resources are limited. 
+I am a senior at Vanderbilt University, double majoring in Computer Science and Mathematics. My research interests lie at the intersection of algorithmic fairness, causal inference, interpretable machine learning, and optimization under uncertainty. I am particularly interested in how we can develop, select, and improve learning models for consequential decisions, especially when causal assumptions are uncertain and computational or institutional resources are limited. 
 
 These are the questions I am trying to answer through my research: 
 
-* **Fairness and causal uncertainty**: What fairness guarantees can we establish about a model when the causal assumptions underlying its predictions and counterfactuals are uncertain?
+* **Fairness and causal uncertainty**: What can we reliably conclude about a model's fairness when the causal relationships used to evaluate it are uncertain?
 
-* **Interpretability and model improvement**: How can formal verification guide model improvement and selection, and what trade-offs arise between interpretability, predictive performance, and computational efficiency?
+* **Interpretability and model improvement**: How can we distinguish the performance limitations inherent to interpretable model classes from those that could be overcome through improved learning algorithms, and how can this understanding guide model design and selection?
 
-* **Decision-making under uncertainty and constraints**: How can these guarantees, along with their limitations, inform decisions in public-service systems where resources are scarce and uncertainty cannot always be resolved?
+* **Decision-making under uncertainty**: How can robustness and fairness guarantees, and their limitations, inform decisions in public-service systems where resources are scarce and uncertainty cannot always be resolved?
 
 
 
